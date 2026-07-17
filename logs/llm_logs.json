@@ -1,0 +1,24 @@
+[
+    {
+        "timestamp": "2026-07-14 20:00:00",
+        "session_id": "123456",
+        "prompt": "What is AI?",
+        "response": "Artificial Intelligence is the simulation of human intelligence.",
+        "latency": 1.45,
+        "prompt_tokens": 3,
+        "response_tokens": 9,
+        "total_tokens": 12,
+        "status": "success"
+    },
+    {
+        "timestamp": "2026-07-14 20:31:24",
+        "session_id": "8e19bc91-c161-43ec-a952-e49cbc2cbc0f",
+        "prompt": "trump",
+        "response": "It seems like you're referring to Donald Trump, the 45th President of the United States. He served from 2017 to 2021. \n\nIf you're looking for information on his presidency, policies, or controversies, I can provide you with an overview. Some key aspects of his presidency include:\n\n1. **Economic policies**: Trump implemented tax cuts, rolled back regulations, and imposed tariffs on imported goods.\n2. **Immigration policies**: He introduced a travel ban targeting predominantly Muslim countries, attempted to end the Deferred Action for Childhood Arrivals (DACA) program, and increased border security efforts.\n3. **Environmental policies**: Trump withdrew the United States from the Paris Climate Agreement and rolled back various environmental regulations.\n4. **International relations**: He pursued a more isolationist foreign policy, withdrawing from international agreements like the Iran nuclear deal and the Trans-Pacific Partnership.\n\nTrump's presidency was also marked by controversy, including investigations into Russian interference in the 2016 election, impeachment proceedings, and criticism of his handling of the COVID-19 pandemic.\n\nIf you have a specific question or topic related to Donald Trump, feel free to ask, and I'll do my best to provide more information.",
+        "latency": 4.851,
+        "prompt_tokens": 1,
+        "response_tokens": 184,
+        "total_tokens": 185,
+        "status": "success"
+    }
+]
